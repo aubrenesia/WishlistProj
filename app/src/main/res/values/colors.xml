@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- These colors are inspired by Amazon's look (navy blue + orange) -->
+    <color name="amazon_navy">#131921</color>
+    <color name="amazon_navy_dark">#0F171E</color>
+    <color name="amazon_orange">#FF9900</color>
+    <color name="amazon_orange_dark">#E68A00</color>
+    <color name="amazon_white">#FFFFFF</color>
+    <color name="amazon_light_gray">#F2F2F2</color>
+    <color name="amazon_text_gray">#565959</color>
+</resources>

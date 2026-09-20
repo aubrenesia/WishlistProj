@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main screen: has a form at the top to add items, and a scrollable list below -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/amazon_light_gray"
+    android:padding="16dp">
+
+    <!-- Header bar to look like a store app -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textColor="@color/amazon_white"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:background="@color/amazon_navy"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Name input -->
+    <EditText
+        android:id="@+id/editTextName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_name"
+        android:inputType="text"
+        android:background="@android:drawable/edit_text"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Price input -->
+    <EditText
+        android:id="@+id/editTextPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_price"
+        android:inputType="numberDecimal"
+        android:background="@android:drawable/edit_text"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- URL input -->
+    <EditText
+        android:id="@+id/editTextUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_url"
+        android:inputType="textUri"
+        android:background="@android:drawable/edit_text"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Add button, styled with our orange accent color -->
+    <Button
+        android:id="@+id/buttonAdd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/button_add"
+        android:backgroundTint="@color/amazon_orange"
+        android:textColor="@color/amazon_navy"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Little hint so the user knows how to delete items -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/long_press_hint"
+        android:textColor="@color/amazon_text_gray"
+        android:textSize="12sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- This is where all the wishlist items will show up -->
+    <!-- It scrolls automatically when there are too many items to fit -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewWishlist"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

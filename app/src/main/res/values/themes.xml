@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- This is my custom theme, made to look like an Amazon-style shopping app -->
+    <style name="Theme.WishlistApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Main brand colors -->
+        <item name="colorPrimary">@color/amazon_navy</item>
+        <item name="colorPrimaryDark">@color/amazon_navy_dark</item>
+        <!-- Accent / button color -->
+        <item name="colorAccent">@color/amazon_orange</item>
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/amazon_navy_dark</item>
+        <!-- Background behind everything -->
+        <item name="android:windowBackground">@color/amazon_light_gray</item>
+    </style>
+
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This is the layout for ONE row in the wishlist list -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/amazon_white"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp">
+
+    <!-- Item name, big and bold like a product title -->
+    <TextView
+        android:id="@+id/textViewName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/amazon_navy"
+        tools:text="Cool Headphones" />
+
+    <!-- Item price, colored orange like a deal price -->
+    <TextView
+        android:id="@+id/textViewPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="@color/amazon_orange_dark"
+        android:layout_marginTop="4dp"
+        tools:text="$59.99" />
+
+    <!-- Item URL, small gray text underneath -->
+    <TextView
+        android:id="@+id/textViewUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="@color/amazon_text_gray"
+        android:layout_marginTop="4dp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        tools:text="https://example.com/headphones" />
+
+</LinearLayout>

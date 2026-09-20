@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Wishlist</string>
+    <string name="hint_name">Item name</string>
+    <string name="hint_price">Price</string>
+    <string name="hint_url">Link (URL)</string>
+    <string name="button_add">Add to Wishlist</string>
+    <string name="empty_fields_message">Please fill in the name and price</string>
+    <string name="item_deleted_message">Item deleted</string>
+    <string name="long_press_hint">Long press an item to delete it</string>
+</resources>
